@@ -1,0 +1,295 @@
+@charset "UTF-8";
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+/* App.vue 或 uni.scss */
+.data-v-54ff4a66 .u-picker__view__column__item {
+  font-size: 32rpx !important;
+}
+.data-v-54ff4a66 .u-toolbar {
+  height: 60rpx !important;
+}
+.data-v-54ff4a66 .u-toolbar__wrapper__cancel {
+  font-size: 45rpx !important;
+  padding: 0 15rpx !important;
+}
+.data-v-54ff4a66 .u-toolbar__wrapper__confirm {
+  font-size: 45rpx !important;
+  padding: 0 15rpx !important;
+}
+.data-v-54ff4a66 .u-safe-bottom {
+  height: 500rpx;
+  width: 500rpx;
+}
+.camera-page.data-v-54ff4a66 {
+  --control-h: 150rpx;
+  --preview-h: 160rpx;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 99;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background-color: #000000;
+}
+.camera-page .camera-box.data-v-54ff4a66 {
+  --aperture-t: 10vh;
+  --aperture-w: 560rpx;
+  --aperture-line: 4rpx;
+  --aperture-line-style: 4rpx dashed #fff;
+  --edit-padding: 64rpx;
+  position: relative;
+  width: 100vw;
+  height: calc(100vh - var(--control-h) - var(--preview-h));
+}
+.camera-page .camera-box .camera-aperture.data-v-54ff4a66 {
+  position: absolute;
+  top: 10vh;
+  left: 0;
+  right: 0;
+  width: var(--aperture-w);
+  height: var(--aperture-w);
+  border-style: dashed;
+  border-width: 4rpx;
+  border-color: #f9f9f9;
+  margin: 0 auto;
+  pointer-events: none;
+  opacity: 0;
+}
+.camera-page .camera-box .camera-aperture-line.data-v-54ff4a66 {
+  position: absolute;
+  background-color: #fff;
+  z-index: 2;
+}
+.camera-page .camera-box .camera-aperture-top.data-v-54ff4a66 {
+  top: var(--aperture-t);
+  left: calc((100vw - var(--aperture-w)) / 2);
+  width: var(--aperture-w);
+  height: var(--aperture-line);
+}
+.camera-page .camera-box .camera-aperture-right.data-v-54ff4a66 {
+  top: var(--aperture-t);
+  left: calc(var(--aperture-w) + (100vw - var(--aperture-w)) / 2);
+  width: var(--aperture-line);
+  height: var(--aperture-w);
+}
+.camera-page .camera-box .camera-aperture-bottom.data-v-54ff4a66 {
+  top: calc(var(--aperture-t) + var(--aperture-w));
+  left: calc((100vw - var(--aperture-w)) / 2);
+  width: calc(var(--aperture-w) + var(--aperture-line));
+  height: var(--aperture-line);
+}
+.camera-page .camera-box .camera-aperture-left.data-v-54ff4a66 {
+  top: var(--aperture-t);
+  left: calc((100vw - var(--aperture-w)) / 2);
+  width: var(--aperture-line);
+  height: var(--aperture-w);
+}
+.camera-page .camera-box .camera-aperture-tips.data-v-54ff4a66 {
+  position: absolute;
+  top: calc(var(--aperture-t) + var(--aperture-w) + 60rpx);
+  left: 0;
+  right: 0;
+  font-size: 32rpx;
+  color: #fff;
+  max-width: 95%;
+  color: #fff;
+  text-align: center;
+  margin: 0 auto;
+}
+.camera-page .camera-control.data-v-54ff4a66 {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: var(--control-h);
+  background-color: #333;
+  padding: 0 56rpx;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 999;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+}
+.camera-page .camera-control .left-item.data-v-54ff4a66 {
+  width: 25%;
+  display: flex;
+}
+.camera-page .camera-control .left-item .sample.data-v-54ff4a66 {
+  font-size: 32rpx;
+  color: var(--theme-color);
+}
+.camera-page .camera-control .center-item.data-v-54ff4a66 {
+  width: 50%;
+  display: flex;
+  align-items: center;
+}
+.camera-page .camera-control .center-item .photo-btn.data-v-54ff4a66 {
+  width: 140rpx;
+  height: 140rpx;
+  border: 4rpx solid var(--theme-color);
+  border-radius: 50%;
+  padding: 10rpx;
+  box-sizing: border-box;
+  margin: 0 auto;
+}
+.camera-page .camera-control .center-item .photo-btn .photo.data-v-54ff4a66 {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background-color: var(--theme-color);
+}
+.camera-page .camera-control .right-item.data-v-54ff4a66 {
+  width: 25%;
+  display: flex;
+  justify-content: flex-end;
+  font-size: 30rpx;
+}
+.camera-page .camera-control .right-item .device-pos.data-v-54ff4a66 {
+  width: 66rpx;
+  height: 66rpx;
+}
+.camera-page .camera-img.data-v-54ff4a66 {
+  position: relative;
+  width: 100vw;
+  z-index: 9999;
+}
+.camera-page .camera-img .preview-box.data-v-54ff4a66 {
+  width: 100%;
+  height: calc(100vh - var(--control-h));
+  background-color: #333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.camera-page .camera-img .preview-box .preview.data-v-54ff4a66 {
+  width: 100%;
+  height: 100%;
+}
+.camera-page .camera-img .preview-edit.data-v-54ff4a66 {
+  width: 100%;
+  height: var(--control-h);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 60rpx;
+  box-sizing: border-box;
+  background-color: #333;
+  z-index: 9;
+}
+.camera-page .camera-img .preview-edit .preview-edit-btn.data-v-54ff4a66 {
+  padding: 16rpx 36rpx;
+  border-radius: 12rpx;
+  background-color: #fff;
+  font-size: 32rpx;
+  line-height: 1;
+  color: #565656;
+  font-weight: bold;
+}
+.camera-page .camera-img .preview-edit .submit-btn.data-v-54ff4a66 {
+  color: var(--theme-color);
+}
+.camera-page .preview-area.data-v-54ff4a66 {
+  position: fixed;
+  bottom: var(--control-h);
+  left: 0;
+  width: 100%;
+  height: var(--preview-h);
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 998;
+}
+.camera-page .preview-area .preview-scroll.data-v-54ff4a66 {
+  width: 100%;
+  height: 100%;
+  white-space: nowrap;
+  padding: 16rpx;
+  box-sizing: border-box;
+}
+.camera-page .preview-area .preview-grid.data-v-54ff4a66 {
+  display: inline-flex;
+  gap: 16rpx;
+}
+.camera-page .preview-area .preview-item.data-v-54ff4a66 {
+  width: 120rpx;
+  height: 120rpx;
+  border-radius: 12rpx;
+  overflow: hidden;
+  border: 2rpx solid rgba(255, 255, 255, 0.3);
+  position: relative;
+}
+.camera-page .preview-area .preview-item image.data-v-54ff4a66 {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.camera-page .preview-area .preview-item .delete-icon.data-v-54ff4a66 {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 50rpx;
+  height: 50rpx;
+  background-color: rgba(0, 0, 0, 0.6);
+  color: #ffffff;
+  text-align: center;
+  line-height: 50rpx;
+  border-radius: 50%;
+  font-size: 45rpx;
+  z-index: 10;
+}
+.camera-page .camera-canvas.data-v-54ff4a66 {
+  position: fixed;
+  top: 200vh;
+  left: 0;
+  z-index: -999;
+  opacity: 0;
+}
+.safety-zone-bottom.data-v-54ff4a66 {
+  --safety-zone-bottom: 34rpx;
+}
+.safety-zone-bottom .camera-img > .preview-box.data-v-54ff4a66,
+.safety-zone-bottom .camera-box.data-v-54ff4a66 {
+  height: calc(100vh - var(--control-h) - var(--safety-zone-bottom));
+}
+/* 添加提示文字样式 */
+.photo-tip.data-v-54ff4a66 {
+  position: absolute;
+  top: 20rpx;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  text-align: center;
+  padding: 10rpx;
+}
+.photo-tip text.data-v-54ff4a66 {
+  background-color: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  padding: 10rpx 30rpx;
+  border-radius: 30rpx;
+  font-size: 28rpx;
+}

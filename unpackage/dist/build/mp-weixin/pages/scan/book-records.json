@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "上书记录",
+  "usingComponents": {
+    "u-datetime-picker": "/uni_modules/uview-ui/components/u-datetime-picker/u-datetime-picker",
+    "u-button": "/uni_modules/uview-ui/components/u-button/u-button"
+  }
+}

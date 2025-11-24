@@ -1,0 +1,9 @@
+{
+  "navigationBarTitleText": "扫码记录",
+  "usingComponents": {
+    "u--input": "/uni_modules/uview-ui/components/u--input/u--input",
+    "u-button": "/uni_modules/uview-ui/components/u-button/u-button",
+    "u--textarea": "/uni_modules/uview-ui/components/u--textarea/u--textarea",
+    "u-subsection": "/uni_modules/uview-ui/components/u-subsection/u-subsection"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "navigationBarTitleText": "首页",
+  "usingComponents": {
+    "isbn-upload-form": "/pages/isbn-upload/index",
+    "title-upload-form": "/pages/title-upload/index",
+    "photo-upload-form": "/pages/photo-upload/index"
+  }
+}

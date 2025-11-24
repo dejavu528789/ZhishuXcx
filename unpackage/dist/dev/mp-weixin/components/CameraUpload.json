@@ -1,0 +1,6 @@
+{
+  "usingComponents": {
+    "bcode-camera": "/uni_modules/bcode-camera/components/bcode-camera/bcode-camera"
+  },
+  "component": true
+}

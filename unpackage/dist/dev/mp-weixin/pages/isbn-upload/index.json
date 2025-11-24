@@ -1,0 +1,15 @@
+{
+  "navigationBarTitleText": "Isbn-上传",
+  "enablePullDownRefresh": true,
+  "usingComponents": {
+    "u-popup": "/uni_modules/uview-ui/components/u-popup/u-popup",
+    "u-picker": "/uni_modules/uview-ui/components/u-picker/u-picker",
+    "tab-bar": "/components/TabBar",
+    "bcode-camera": "/uni_modules/bcode-camera/components/bcode-camera/bcode-camera",
+    "price-stock-control": "/components/PriceStockControl",
+    "camera-upload": "/components/CameraUpload",
+    "book-condition-select": "/components/BookConditionSelect",
+    "on-sale-products": "/components/BookProductList",
+    "warehouse-selector": "/components/WarehouserSelector"
+  }
+}

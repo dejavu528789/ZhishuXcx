@@ -1,0 +1,8 @@
+{
+  "navigationBarTitleText": "选择仓库",
+  "usingComponents": {
+    "u-picker": "/uni_modules/uview-ui/components/u-picker/u-picker",
+    "u-tag": "/uni_modules/uview-ui/components/u-tag/u-tag",
+    "u-upload": "/uni_modules/uview-ui/components/u-upload/u-upload"
+  }
+}

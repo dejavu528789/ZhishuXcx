@@ -1,0 +1,67 @@
+{
+  "pages": [
+    "pages/login/index",
+    "pages/entry/index",
+    "pages/index/index",
+    "pages/scan/history",
+    "pages/user/index",
+    "pages/user/memberSelect",
+    "pages/scan/book-records",
+    "pages/isbn-upload/index",
+    "pages/title-upload/index",
+    "pages/shelf/management",
+    "pages/goods/index",
+    "pages/clone-tool/index"
+  ],
+  "subPackages": [
+    {
+      "root": "pages/warehouse",
+      "pages": [
+        "warehouse-select",
+        "create-warehouse"
+      ]
+    },
+    {
+      "root": "pages/register",
+      "pages": [
+        "index"
+      ]
+    }
+  ],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "智助",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F5F5F5",
+    "enablePullDownRefresh": true,
+    "backgroundTextStyle": "dark"
+  },
+  "tabBar": {
+    "color": "#7A7E83",
+    "selectedColor": "#2979ff",
+    "borderStyle": "black",
+    "backgroundColor": "#ffffff",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "iconPath": "/static/tabbar/index.png",
+        "selectedIconPath": "/static/tabbar/index.png",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/scan/history",
+        "iconPath": "/static/tabbar/setting.png",
+        "selectedIconPath": "/static/tabbar/setting.png",
+        "text": "设置"
+      },
+      {
+        "pagePath": "pages/user/index",
+        "iconPath": "/static/tabbar/my.png",
+        "selectedIconPath": "/static/tabbar/my.png",
+        "text": "我的"
+      }
+    ]
+  },
+  "lazyCodeLoading": "requiredComponents",
+  "usingComponents": {}
+}

@@ -1,0 +1,11 @@
+{
+  "navigationBarTitleText": "首页",
+  "usingComponents": {
+    "u-picker": "/uni_modules/uview-ui/components/u-picker/u-picker",
+    "u-tag": "/uni_modules/uview-ui/components/u-tag/u-tag",
+    "u-upload": "/uni_modules/uview-ui/components/u-upload/u-upload",
+    "bcode-camera": "/uni_modules/bcode-camera/components/bcode-camera/bcode-camera",
+    "u-popup": "/uni_modules/uview-ui/components/u-popup/u-popup",
+    "u-button": "/uni_modules/uview-ui/components/u-button/u-button"
+  }
+}
